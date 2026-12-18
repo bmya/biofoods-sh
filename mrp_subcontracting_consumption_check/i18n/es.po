@@ -1,0 +1,74 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* mrp_subcontracting_consumption_check
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: mrp_subcontracting_consumption_check
+#. odoo-python
+#: code:addons/mrp_subcontracting_consumption_check/models/mrp_production.py:0
+msgid ""
+"%(production)s, %(product)s: expected %(expected)s %(uom)s, recorded "
+"%(done)s %(uom)s"
+msgstr ""
+"%(production)s, %(product)s: esperado %(expected)s %(uom)s, registrado "
+"%(done)s %(uom)s"
+
+#. module: mrp_subcontracting_consumption_check
+#. odoo-python
+#: code:addons/mrp_subcontracting_consumption_check/models/mrp_production.py:0
+msgid "(it would be cancelled)"
+msgstr "(se cancelaría)"
+
+#. module: mrp_subcontracting_consumption_check
+#. odoo-python
+#: code:addons/mrp_subcontracting_consumption_check/models/mrp_production.py:0
+msgid "Closed with forced subcontracting consumption (receipt %(receipt)s):"
+msgstr "Cerrada con consumo de subcontratación forzado (recepción %(receipt)s):"
+
+#. module: mrp_subcontracting_consumption_check
+#: model:ir.model.fields,field_description:mrp_subcontracting_consumption_check.field_stock_picking__subcontracting_force_consumption
+msgid "Force subcontracting consumption"
+msgstr "Forzar consumo de subcontratación"
+
+#. module: mrp_subcontracting_consumption_check
+#. odoo-python
+#: code:addons/mrp_subcontracting_consumption_check/models/mrp_production.py:0
+msgid ""
+"The receipt cannot be validated: the subcontracting orders would not consume the expected components.\n"
+"\n"
+"%(lines)s\n"
+"\n"
+"What to do:\n"
+"- First validate the components delivery to the subcontractor (e.g. GU/RES), so the components are reserved at the subcontracting location, and then validate this receipt again.\n"
+"- Or use \"Check availability\" on the subcontracting order (or on the delivery to the subcontractor) to reserve the components.\n"
+"- If this consumption is correct, a Manufacturing Administrator can tick \"Force subcontracting consumption\" on the receipt (Additional Info tab) and validate it again."
+msgstr ""
+"No se puede validar la recepción: las órdenes de subcontratación no consumirían los componentes esperados.\n"
+"\n"
+"%(lines)s\n"
+"\n"
+"Qué hacer:\n"
+"- Valide primero el envío de materiales al subcontratista (por ejemplo, GU/RES), para que los componentes queden reservados en la ubicación de subcontratación, y luego vuelva a validar esta recepción.\n"
+"- O use \"Comprobar disponibilidad\" en la orden de subcontratación (o en el envío de materiales al subcontratista) para reservar los componentes.\n"
+"- Si este consumo es correcto, un Administrador de Fabricación puede marcar \"Forzar consumo de subcontratación\" en la recepción (pestaña Información adicional) y volver a validarla."
+
+#. module: mrp_subcontracting_consumption_check
+#: model:ir.model.fields,help:mrp_subcontracting_consumption_check.field_stock_picking__subcontracting_force_consumption
+msgid ""
+"Validate this receipt even if the subcontracting orders it closes would "
+"consume different component quantities than expected (or cancel components)."
+" The differences are logged on each manufacturing order."
+msgstr ""
+"Valida esta recepción aunque las órdenes de subcontratación que cierra "
+"consuman cantidades de componentes distintas a las esperadas (o cancelen componentes)."
+" Las diferencias quedan registradas en cada orden de fabricación."
